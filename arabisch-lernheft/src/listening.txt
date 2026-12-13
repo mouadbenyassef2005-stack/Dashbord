@@ -1,0 +1,25 @@
+// Kapitel.Satz | falsche Bedeutung 1 | falsche Bedeutung 2 | Frage | Antwort
+1.5 | Allah ist der Vergebende und der Barmherzige. | Allah ist der Hörende und der Sehende. | Welche zwei Namen Allahs werden genannt? | Der Schöpfer (al-Khāliq) und der Versorger (ar-Razzāq).
+1.7 | Wir danken unserem Herrn, weil Er uns versorgt. | Wir rufen unseren Herrn an, weil Er uns sieht. | Warum rufen wir unseren Herrn an? | Weil Er unser Bittgebet hört.
+2.5 | Wir glauben an die Bücher und die Propheten. | Wir lieben die Engel und die Gelehrten. | An wen glauben wir? | An die Engel und an die Gesandten.
+2.8 | Wir glauben an das Verborgene, weil wir es gesehen haben. | Wir glauben an Allah, weil Er uns versorgt. | Warum glauben wir an das Verborgene? | Weil Allah es uns mitgeteilt hat.
+3.5 | Wir fasten und beten in der Moschee. | Wir stehen und sitzen vor dem Lehrer. | Was tun wir im Gebet? | Wir verbeugen uns und werfen uns vor Allah nieder.
+3.8 | Wir bitten Allah vor dem Gebet und fasten viel. | Wir bitten Allah nach dem Essen und danken Ihm oft. | Wann bitten wir Allah? | Nach dem Gebet.
+4.6 | Der Schüler schrieb den Vers und lernte ihn auswendig. | Der Lehrer las den Vers und erklärte ihn. | Was tat der Schüler, nachdem er den Vers gelesen hatte? | Er dachte über die Bedeutung des Verses nach.
+4.8 | Die Wahrheit ist verborgen, und das Falsche dauert an. | Das Wissen ist Licht, und die Unwissenheit vergeht. | Was besteht nicht? | Das Falsche.
+5.4 | Der Gläubige dankt bei einer Gabe. | Der Gläubige verzweifelt bei einer Prüfung. | Wie verhält sich der Gläubige bei einer Prüfung? | Er ist geduldig.
+5.7 | Ihn traf ein Unglück, da klagte er und wurde zornig. | Er hatte Erfolg, da dankte er Allah. | Was geschah, und wie reagierte er? | Ein Unglück traf ihn; er war geduldig und mit Allahs Beschluss zufrieden.
+6.2 | Allah zählt die Taten. | Allah versorgt Seine Diener. | Was tut Allah mit den Sünden? | Er vergibt sie.
+6.6 | Wer seine Sünde verbirgt, dem vergibt Allah. | Wer betet, dessen Gebet nimmt Allah an. | Wessen Reue nimmt Allah an? | Die Reue dessen, der seine Sünde bereut.
+7.3 | Wir fürchten das Paradies und erhoffen das Feuer. | Wir erhoffen das Paradies und das Wissen. | Was erhoffen wir, und was fürchten wir? | Wir erhoffen das Paradies und fürchten das Feuer.
+7.6 | Die Bücher werden auf dem Tisch gelesen. | Die Taten werden in einem Buch geschrieben. | Was wird gewogen? | Die Taten.
+8.4 | Der Gläubige bricht sein Versprechen. | Der Gläubige liebt den Lehrer. | Was hält der Gläubige ein? | Sein Versprechen.
+8.6 | Unrecht ist erlaubt, und Gerechtigkeit ist verboten. | Unrecht ist verboten, und das Almosen ist Pflicht. | Was ist Pflicht? | Die Gerechtigkeit.
+9.4 | Unser Haus ist weit entfernt vom Haus unserer Verwandten. | Unsere Moschee ist nahe am Haus unseres Nachbarn. | Wessen Haus ist nahe bei unserem Haus? | Das Haus unseres Nachbarn.
+9.6 | Der Vater liebt seine Kinder und arbeitet für sie. | Die Mutter liebt ihre Familie und kocht für sie. | Was tut die Mutter für ihre Kinder? | Sie liebt sie und bittet für sie.
+10.5 | Wir besuchen den Nachbarn, den Freund und den Verwandten. | Wir grüßen den Armen, den Reichen und den Gast. | Wem geben wir? | Dem Bedürftigen, dem Armen und dem Bittenden.
+10.8 | Streit unter Freunden ist ein schlechtes Werk. | Versöhnung unter Verwandten ist Pflicht. | Zwischen wem soll Versöhnung stattfinden? | Zwischen Streitenden.
+11.3 | Allah vergibt uns im Jenseits. | Allah versorgt uns im Paradies. | Wo versorgt Allah uns? | Im Diesseits.
+11.6 | Jeder Mensch kennt seine Frist. | Allah kennt nur die Frist der Gläubigen. | Wer kennt die Frist eines Menschen? | Nur Allah.
+12.5 | Der Gehorsam entfernt das Herz von Allah. | Der Ungehorsam bringt das Herz Allah näher. | Was bewirkt der Ungehorsam? | Er entfernt das Herz von Allah.
+12.9 | Die Versöhnung beginnt mit der Familie. | Die Besserung beginnt mit dem Lehrer. | Womit beginnt die Besserung? | Mit der Besserung der eigenen Seele.

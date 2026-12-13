@@ -1,0 +1,4 @@
+build/*.p1.*
+build/*.raw.html
+build/*.toc.json
+src/__pycache__/

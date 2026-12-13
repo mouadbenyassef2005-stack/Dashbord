@@ -1,0 +1,158 @@
+@font-face{font-family:'Amiri';src:url('../fonts/amiri-arabic-400-normal.woff2') format('woff2');font-weight:400}
+@font-face{font-family:'Amiri';src:url('../fonts/amiri-arabic-700-normal.woff2') format('woff2');font-weight:700}
+@font-face{font-family:'AmiriQuran';src:url('../fonts/amiri-quran-arabic-400-normal.woff2') format('woff2')}
+@font-face{font-family:'SS3';src:url('../fonts/source-sans-3-latin-400-normal.woff2') format('woff2');font-weight:400;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'SS3';src:url('../fonts/source-sans-3-latin-600-normal.woff2') format('woff2');font-weight:600;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'SS3';src:url('../fonts/source-sans-3-latin-700-normal.woff2') format('woff2');font-weight:700;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'SS3';src:url('../fonts/source-sans-3-latin-ext-400-normal.woff2') format('woff2');font-weight:400;unicode-range:U+0100-02AF,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'SS3';src:url('../fonts/source-sans-3-latin-ext-600-normal.woff2') format('woff2');font-weight:600;unicode-range:U+0100-02AF,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'SS3';src:url('../fonts/source-sans-3-latin-ext-600-normal.woff2') format('woff2');font-weight:700;unicode-range:U+0100-02AF,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'SerifH';src:url('../fonts/source-serif-4-latin-600-normal.woff2') format('woff2');font-weight:600}
+@font-face{font-family:'SerifH';src:url('../fonts/source-serif-4-latin-700-normal.woff2') format('woff2');font-weight:700}
+@font-face{font-family:'SerifH';src:url('../fonts/source-serif-4-latin-ext-400-normal.woff2') format('woff2');font-weight:600;unicode-range:U+0100-02AF,U+1E00-1EFF}
+@font-face{font-family:'SerifH';src:url('../fonts/source-serif-4-latin-ext-400-normal.woff2') format('woff2');font-weight:700;unicode-range:U+0100-02AF,U+1E00-1EFF}
+
+:root{--g:#0b5d4e;--g2:#e5f0ed;--g3:#f3f8f6;--gold:#b0852a;--gold2:#f7efdc;--ink:#1c2b2a;--mut:#5d6c69;--line:#c9d5d1;--red:#9b2c2c}
+*{box-sizing:border-box}
+html{font-family:'SS3','Inter',sans-serif;font-size:9.6pt;color:var(--ink);line-height:1.38;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0}
+@page{size:A4;margin:21mm 15mm 19mm 15mm;
+  @bottom-center{content:counter(page);font:8.5pt 'SS3','Inter',sans-serif;color:#4a5a57}
+  @bottom-right{content:"Arabisch mit dem Wortschatz des Qurʾān";font:8pt 'SS3','Inter',sans-serif;color:#7a8a87}}
+@page cover{margin:0;@bottom-center{content:none}@bottom-left{content:none}@bottom-right{content:none}@top-left{content:none}@top-right{content:none}}
+@page pA{@top-left{content:"Teil A · Wortschatz";font:600 8.5pt 'SS3','Inter',sans-serif;color:var(--g)}}
+@page pB{@top-left{content:"Teil B · Lernsätze";font:600 8.5pt 'SS3','Inter',sans-serif;color:var(--g)}}
+@page pC{@top-left{content:"Teil C · Diktate";font:600 8.5pt 'SS3','Inter',sans-serif;color:var(--g)}}
+@page pD{@top-left{content:"Teil D · Hörverständnis";font:600 8.5pt 'SS3','Inter',sans-serif;color:var(--g)}}
+@page pE{@top-left{content:"Teil E · Schreibübungen";font:600 8.5pt 'SS3','Inter',sans-serif;color:var(--g)}}
+@page pF{@top-left{content:"Teil F · Grammatik und Rechtschreibung";font:600 8.5pt 'SS3','Inter',sans-serif;color:var(--g)}}
+@page pG{@top-left{content:"Teil G · Wiederholung";font:600 8.5pt 'SS3','Inter',sans-serif;color:var(--g)}}
+@page pT{@top-left{content:"Lehrerheft · Didaktik und Bewertung";font:600 8.5pt 'SS3','Inter',sans-serif;color:var(--red)}}
+@page pI{@top-left{content:"Einführung";font:600 8.5pt 'SS3','Inter',sans-serif;color:var(--g)}}
+.pgA{page:pA}.pgB{page:pB}.pgC{page:pC}.pgD{page:pD}.pgE{page:pE}.pgF{page:pF}.pgG{page:pG}.pgT{page:pT}.pgI{page:pI}.pgcover{page:cover}
+.brk{break-before:page}
+.avoid{break-inside:avoid}
+
+/* Arabisch */
+.ar{font-family:'Amiri','Amiri Quran',serif;direction:rtl;unicode-bidi:isolate;line-height:1.9;font-weight:400}
+.arb{font-family:'Amiri',serif;direction:rtl;text-align:right;line-height:2.0}
+.ar-s{font-size:13pt}.ar-m{font-size:16pt}.ar-l{font-size:20pt}.ar-xl{font-size:27pt}.ar-xxl{font-size:40pt}
+.qar{font-family:'AmiriQuran','Amiri',serif;direction:rtl;text-align:right;font-size:15pt;line-height:2.1}
+.de{font-family:'SS3','Inter',sans-serif}
+.mut{color:var(--mut)}.sm{font-size:8.3pt}.xs{font-size:7.6pt}
+b,strong{font-weight:700}
+
+h1,h2,h3,h4{font-family:'SerifH','Source Serif 4',serif;color:var(--g);margin:0;line-height:1.2}
+h2{font-size:15pt;margin:0 0 3mm}
+h3{font-size:11.5pt;margin:4mm 0 2mm}
+h4{font-size:10pt;margin:3mm 0 1.5mm;color:var(--ink)}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-left:5mm}li{margin-bottom:.6mm}
+
+/* Bänder */
+.band{background:var(--g);color:#fff;border-radius:2mm;padding:6mm 7mm;margin-bottom:5mm;display:flex;justify-content:space-between;align-items:center;position:relative;overflow:hidden}
+.band::after{content:"";position:absolute;right:-8mm;top:-8mm;width:36mm;height:36mm;border:1.2mm solid rgba(255,255,255,.12);transform:rotate(45deg)}
+.band::before{content:"";position:absolute;right:2mm;top:2mm;width:22mm;height:22mm;border:1mm solid rgba(255,255,255,.12);transform:rotate(45deg)}
+.band h1{color:#fff;font-size:21pt}
+.band .sub{color:#f4e3b5;font-size:9.5pt;margin-top:1.5mm}
+.band .letter{font-family:'SerifH',serif;font-size:34pt;color:#f4e3b5;opacity:.9;margin-right:6mm;font-weight:700}
+.band .barab{font-family:'Amiri',serif;font-size:25pt;direction:rtl;z-index:2;color:#fff;line-height:1.7}
+.sechead{display:flex;align-items:baseline;gap:3mm;border-bottom:.5mm solid var(--g);padding-bottom:1.2mm;margin:0 0 3.5mm}
+.sechead .n{font-family:'SerifH',serif;font-weight:700;color:var(--gold);font-size:15pt}
+.sechead h2{margin:0;flex:1}
+.sechead .arh{font-family:'Amiri',serif;direction:rtl;font-size:15pt;color:var(--g);line-height:1.7}
+
+/* Karten */
+.card{border:.3mm solid var(--line);border-left:1.6mm solid var(--g);border-radius:1.5mm;padding:2.2mm 3.2mm 2.2mm;margin:0 0 2.6mm;background:#fff;break-inside:avoid}
+.c-head{display:flex;align-items:center;gap:3mm}
+.c-head .num{background:var(--g);color:#fff;border-radius:50%;width:6.2mm;height:6.2mm;min-width:6.2mm;font-size:7.5pt;display:flex;align-items:center;justify-content:center;font-weight:700}
+.c-head .w{font-family:'Amiri',serif;direction:rtl;font-size:21pt;line-height:1.6;color:var(--ink);min-width:36mm;text-align:right;order:3}
+.c-head .d{font-weight:700;font-size:11pt;color:var(--g);flex:1;order:1}
+.c-head .r{font-size:8pt;color:var(--mut);order:2;white-space:nowrap}
+.c-head .r .ar{font-size:11pt;color:var(--gold)}
+.expl{font-size:8.7pt;color:#3d4d4a;margin:.2mm 0 1.2mm 9mm}
+.ex{display:grid;grid-template-columns:1fr 1fr;gap:3mm;align-items:center;margin-left:9mm;border-top:.2mm dotted var(--line);padding:.3mm 0}
+.ex .t{font-size:8.7pt;color:#44514f}
+.ex .a{direction:rtl;text-align:right;font-family:'Amiri',serif;font-size:14.5pt;line-height:1.85}
+.quran{margin:1.2mm 0 0 9mm;background:var(--gold2);border-radius:1.2mm;padding:1.2mm 2.8mm;border-right:1mm solid var(--gold)}
+.quran .qar{font-size:13.5pt;line-height:2}
+.quran .qref{font-size:7.6pt;color:#7a5c14;margin-top:-.5mm}
+.quran .qref .ar{font-size:10.5pt;color:#5a4410}
+.unitlist{display:grid;grid-template-columns:repeat(3,1fr);gap:1mm 3mm;background:var(--g3);border:.3mm solid var(--line);border-radius:1.5mm;padding:2.2mm 3mm;margin-bottom:3mm}
+.unitlist div{display:flex;justify-content:space-between;align-items:baseline;gap:2mm;border-bottom:.2mm dotted var(--line);font-size:8pt;padding:.3mm 0}
+.unitlist .ar{font-size:12.5pt;line-height:1.6;order:2}
+.unitlist span.dd{order:1;color:var(--mut)}
+
+/* Sätze */
+.srow{display:grid;grid-template-columns:7mm 1fr 1.25fr 4mm;gap:2.5mm;align-items:center;padding:1.3mm 1mm;border-bottom:.25mm solid var(--line);break-inside:avoid}
+.srow .n{color:var(--gold);font-weight:700;font-size:8.5pt}
+.srow .a{direction:rtl;text-align:right;font-family:'Amiri',serif;font-size:17pt;line-height:1.85}
+.srow .t{font-size:8.8pt;color:#41504d}
+.srow .chk{width:3.3mm;height:3.3mm;border:.3mm solid var(--g);border-radius:.6mm}
+.srow:nth-child(even){background:var(--g3)}
+mark.vw{background:none;color:var(--g);font-weight:700;border-bottom:.35mm solid var(--gold)}
+.lvl{display:inline-block;font-size:6.5pt;color:var(--gold);letter-spacing:.2mm}
+
+/* Schreiblinien */
+.wl{border-bottom:.28mm solid #8fa19d;height:10.5mm;margin-top:0}
+.wl.s{height:8.5mm}.wl.l{height:13mm}
+.wlines{margin-top:1mm}
+.item{break-inside:avoid;padding:2mm 0 1.8mm;border-bottom:.25mm dashed var(--line)}
+.item .hd{display:flex;gap:2.5mm;align-items:baseline}
+.item .no{background:var(--g);color:#fff;border-radius:1mm;padding:.2mm 1.8mm;font-weight:700;font-size:8.5pt;min-width:6.5mm;text-align:center}
+.item .q{font-size:9.6pt;flex:1}
+.hint{font-size:8pt;color:var(--mut)}
+.hint .ar{font-size:11.5pt;color:var(--g)}
+.chip{display:inline-block;border:.3mm solid var(--g);border-radius:1.2mm;padding:0 2.4mm;margin:0 1mm 1.2mm 0;background:#fff;font-family:'Amiri',serif;direction:rtl;font-size:15pt;line-height:1.7}
+.chip.sm{font-size:12.5pt}
+.bank{background:var(--g3);border:.3mm dashed var(--g);border-radius:1.5mm;padding:2mm 2.5mm;margin:2mm 0 2.5mm}
+.letters{display:inline-flex;direction:rtl;gap:1.2mm}
+.letters span{display:inline-block;border:.3mm solid var(--g);border-radius:1.2mm;min-width:8mm;text-align:center;font-family:'Amiri',serif;font-size:19pt;line-height:1.7;background:#fff}
+.blank{display:inline-block;min-width:26mm;border-bottom:.4mm solid var(--ink);margin:0 1mm;height:1em}
+.box{border:.3mm solid var(--line);border-radius:1.5mm;padding:2.2mm 3mm;margin:0 0 3mm;break-inside:avoid;background:#fff}
+.tip{background:var(--g3);border-left:1.4mm solid var(--g);border-radius:1.2mm;padding:2.2mm 3.2mm;margin:0 0 3mm;break-inside:avoid}
+.tip b.t{color:var(--g)}
+.warn{background:#fff7ec;border-left:1.4mm solid #c9772a;border-radius:1.2mm;padding:2.2mm 3.2mm;margin:0 0 3mm;break-inside:avoid}
+.sol{background:#eaf6ee;border:.3mm solid #8cc3a0;border-radius:1.2mm;padding:1.2mm 2.6mm;margin:1mm 0 0;font-size:9pt;break-inside:avoid}
+.sol .lab{display:inline-block;background:#2d7d4d;color:#fff;border-radius:.8mm;font-size:6.8pt;padding:0 1.6mm;margin-right:1.8mm;text-transform:uppercase;letter-spacing:.2mm;font-weight:700}
+.sol .ar{color:#14532d;font-size:15pt}
+.err{color:var(--red);font-weight:700;background:#fde8e8;border-radius:.6mm;padding:0 .6mm}
+.ok{color:#14532d;font-weight:700;background:#dff3e5;border-radius:.6mm;padding:0 .6mm}
+
+table{border-collapse:collapse;width:100%;margin:0 0 3mm}
+th{background:var(--g);color:#fff;text-align:left;padding:1.4mm 2mm;font-size:8.6pt;font-weight:600}
+td{border-bottom:.25mm solid var(--line);padding:1.2mm 2mm;vertical-align:middle;font-size:9pt}
+tr:nth-child(even) td{background:var(--g3)}
+td.ar,th.ar{font-size:14.5pt;text-align:right}
+td .ar{font-size:14.5pt}
+.tbl-c td,.tbl-c th{text-align:center}
+.nm{display:flex;gap:6mm;font-size:8.8pt;color:var(--mut);margin:-1mm 0 3mm}
+.nm span{flex:1;border-bottom:.3mm solid var(--line);padding-bottom:.8mm}
+.pts{float:right;font-size:8pt;color:var(--mut);border:.3mm solid var(--line);border-radius:1mm;padding:.2mm 2mm}
+
+/* Cover */
+.cover{height:297mm;width:210mm;position:relative;background:linear-gradient(160deg,#0b4c40 0%,#0b5d4e 55%,#0e6b59 100%);color:#fff;overflow:hidden;break-after:page}
+.cover svg.pat{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.cover .inner{position:absolute;left:22mm;right:22mm;top:52mm}
+.cover .kicker{letter-spacing:.9mm;text-transform:uppercase;font-size:9.5pt;color:#f4e3b5;font-weight:600}
+.cover h1{color:#fff;font-size:34pt;line-height:1.12;margin:5mm 0 4mm;font-weight:700}
+.cover .arab{font-family:'Amiri',serif;direction:rtl;text-align:right;font-size:31pt;line-height:1.9;color:#fff;margin:6mm 0 4mm;border-top:.4mm solid rgba(244,227,181,.7);border-bottom:.4mm solid rgba(244,227,181,.7);padding:3mm 0}
+.cover .sub{font-size:12pt;color:#e4efe9;max-width:135mm}
+.cover .badge{position:absolute;left:22mm;bottom:56mm;background:#f4e3b5;color:#073d33;padding:3mm 7mm;border-radius:1.5mm;font-weight:700;font-size:15pt;font-family:'SerifH',serif}
+.cover .facts{position:absolute;left:22mm;right:22mm;bottom:20mm;display:grid;grid-template-columns:repeat(4,1fr);gap:4mm;border-top:.3mm solid rgba(255,255,255,.4);padding-top:5mm}
+.cover .facts b{display:block;font-size:20pt;color:#f4e3b5;font-family:'SerifH',serif}
+.cover .facts span{font-size:8.5pt;color:#dcebe5}
+.toc{width:100%}
+.toc .t1{font-weight:700;color:var(--g);margin-top:3mm;font-size:10.5pt}
+.toc .row{display:flex;align-items:baseline;gap:1.5mm;padding:.5mm 0}
+.toc .row .dots{flex:1;border-bottom:.3mm dotted #99aaa6;transform:translateY(-1mm)}
+.toc .row.l2{padding-left:6mm;font-size:9pt;color:#3b4a47}
+.toc .row .pg{font-variant-numeric:tabular-nums;min-width:7mm;text-align:right}
+.mk{color:#fff;font-size:4px;line-height:4px;height:4px;overflow:hidden;display:block;font-family:Inter,sans-serif}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:4mm}
+.cols3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:3mm}
+.right{text-align:right}.center{text-align:center}
+.flowline{display:grid;grid-template-columns:repeat(4,1fr);gap:2.5mm;margin:2mm 0 3mm}
+.flowline>div{background:var(--g3);border:.3mm solid var(--line);border-top:1.2mm solid var(--g);border-radius:1.3mm;padding:2mm 2.4mm;font-size:8.4pt}
+.flowline b{color:var(--g);display:block;font-size:9.4pt;margin-bottom:.6mm}
+.pill{display:inline-block;background:var(--g2);color:var(--g);border-radius:2mm;padding:0 2mm;font-size:7.6pt;font-weight:700;margin-right:1mm}
