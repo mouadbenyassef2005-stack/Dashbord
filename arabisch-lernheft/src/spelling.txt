@@ -1,0 +1,28 @@
+// Satz mit {falsch>>richtig} | Deutsch | Regel
+الْمُؤْمِنُ يُحِبُّ {الصَّلَاهَ>>الصَّلَاةَ}. | Der Gläubige liebt das Gebet. | Weibliche Endung: Tāʾ marbūṭa (ة), nicht Hāʾ (ه).
+{رَحْمَهُ>>رَحْمَةُ} اللَّهِ وَاسِعَةٌ. | Allahs Barmherzigkeit ist weit. | Tāʾ marbūṭa (ة) am Wortende eines weiblichen Nomens.
+{رَحْمَتُة>>رَحْمَتُهُ} وَاسِعَةٌ. | Seine Barmherzigkeit ist weit. | Das Suffix „sein“ wird mit Hāʾ (ـهُ) geschrieben; die Tāʾ marbūṭa wird vor dem Suffix zu تـ.
+نَذْهَبُ {إِلَي>>إِلَى} الْمَسْجِدِ. | Wir gehen zur Moschee. | إِلَى endet auf Alif maqṣūra (ى), nicht Yāʾ (ي).
+هُوَ {فِى>>فِي} الْبَيْتِ. | Er ist im Haus. | فِي wird mit Yāʾ (ي) geschrieben, das Yāʾ trägt zwei Punkte.
+نَرْجُو خَيْرَ {الدُّنْيَى>>الدُّنْيَا} وَالْآخِرَةِ. | Wir erhoffen das Gute des Diesseits und des Jenseits. | Nach einem Yāʾ steht am Wortende Alif (ا), nicht ى: الدُّنْيَا.
+{الاِيمَانُ>>الْإِيمَانُ} فِي الْقَلْبِ. | Der Glaube ist im Herzen. | Hamzat al-qaṭʿ im Wort إِيمَان: Hamza unter dem Alif (إ); es ist kein Hamzat al-waṣl.
+{مُومِنٌ>>مُؤْمِنٌ} صَادِقٌ. | Ein Gläubiger ist wahrhaftig. | Hamza auf Wāw (ؤ): Hamza mit Sukūn nach Damma steht auf dem Wāw.
+{الاخِرَةُ>>الْآخِرَةُ} خَيْرٌ وَأَبْقَى. | Das Jenseits ist besser und bleibender. | Hamza + langes ā am Wortanfang = Alif mit Madda (آ).
+قَرَأَ الطَّالِبُ {الْقُرَانَ>>الْقُرْآنَ}. | Der Schüler las den Qurʾān. | Der Qurʾān wird mit Alif-Madda (آ) geschrieben: الْقُرْآنُ.
+أَجَابَ الْمُعَلِّمُ عَنِ {السُّوَالِ>>السُّؤَالِ}. | Der Lehrer beantwortete die Frage. | Hamza auf Wāw (ؤ): Damma ist der stärkste Vokal im Wort.
+نُؤْمِنُ بِ{الْمَلَايِكَةِ>>الْمَلَائِكَةِ}. | Wir glauben an die Engel. | Hamza nach langem ā mit Kasra steht auf dem Yāʾ-Sitz (ئ): مَلَائِكَة.
+اللَّهُ عَلَى كُلِّ {شَيئٍ>>شَيْءٍ} قَدِيرٌ. | Allah hat Macht über alles. | Nach Sukūn (ي mit Sukūn) steht Hamza am Wortende auf der Zeile (ء).
+قَرَأْتُ {جُزْءً>>جُزْءًا} مِنَ الْقُرْآنِ. | Ich habe einen Teil des Qurʾān gelesen. | Tanwīn-Fatḥ nach Hamza auf der Zeile: Alif wird dennoch geschrieben (جُزْءًا).
+{الصَبْرُ>>الصَّبْرُ} جَمِيلٌ. | Geduld ist schön. | Schadda auf ص: Sonnenbuchstabe verdoppelt sich mit dem Artikel.
+{الشُكْرُ>>الشُّكْرُ} خُلُقٌ جَمِيلٌ. | Dankbarkeit ist ein schöner Charakterzug. | Schadda auf ش nicht vergessen.
+{اللَهُ>>اللَّهُ} رَبُّنَا. | Allah ist unser Herr. | Das Wort اللَّه trägt Schadda auf dem zweiten Lām.
+{أَسْتَغْفَرَ>>اسْتَغْفَرَ} الرَّجُلُ رَبَّهُ. | Der Mann bat seinen Herrn um Vergebung. | Verbform X im Perfekt beginnt mit Hamzat al-waṣl (ا), nicht mit أَ.
+نَشْكُرُ اللَّهَ {كَثِيرٌا>>كَثِيرًا}. | Wir danken Allah oft. | Tanwīn-Fatḥ steht auf dem Alif: كَثِيرًا (nicht Dammatān + Alif).
+نَسْأَلُ اللَّهَ {رَحْمَةًا>>رَحْمَةً}. | Wir bitten Allah um Barmherzigkeit. | Bei Tāʾ marbūṭa wird kein Alif für das Tanwīn-Fatḥ geschrieben: رَحْمَةً.
+نَبْتَعِدُ عَنِ {الضُّلْمِ>>الظُّلْمِ}. | Wir meiden das Unrecht. | ظ (Ẓāʾ) und ض (Ḍād) nicht verwechseln: ظُلْم ohne Ḍād.
+نَرْجُو {السَّوَابَ>>الثَّوَابَ}. | Wir erhoffen den Lohn. | ث (Thāʾ) mit drei Punkten: ثَوَاب, nicht س.
+اعْتَرَفَ {بِزَنْبِهِ>>بِذَنْبِهِ} وَتَابَ. | Er gestand seine Sünde und bereute. | ذ (Dhāl) hat die Grundform des Dāl mit einem Punkt, ز (Zāy) die Grundform des Rāʾ mit einem Punkt: ذَنْب.
+قَرَأَ الطَّالِبُ {الْكِتَبَ>>الْكِتَابَ}. | Der Schüler las das Buch. | Langes ā in der Wortmitte wird mit Alif geschrieben: كِتَاب.
+نَقْرَأُ {هَاذِهِ>>هَذِهِ} الْآيَةَ. | Wir lesen diesen Vers. | هَذِهِ wird ohne Alif nach dem Hāʾ geschrieben (Sonderschreibung).
+نَلْتَقِي غَدًا {أَنْ>>إِنْ} شَاءَ اللَّهُ. | Wir treffen uns morgen, so Allah will. | Das bedingende إِنْ („wenn“) beginnt mit Hamza unter dem Alif.
+الدُّنْيَا فَانِيَةٌ {لاكِنَّ>>لَكِنَّ} الْآخِرَةَ بَاقِيَةٌ. | Das Diesseits vergeht, aber das Jenseits bleibt. | لَكِنَّ („aber“) wird ohne Alif nach dem Lām geschrieben.
