@@ -34,22 +34,22 @@ Orientierung = Pfad und Lektionsziel · Entdecken = Einführungs-Lektionen · Hy
 ## 5. Entfernt aus dem ersten Lernpfad
 | Inhalt | Wo vorher | Verbleib |
 |---|---|---|
-| Wörter بَاب, ثَابِت, تَاب, ثَبَات | Einheit 4, Hypothesen, Tests, Üben | **aufbewahrt**: `content/lektion1.ts` (`WORDS`, Items `word:*`), Texte zu Pausalform (`WORD_VOCALIZATION_NOTE`) |
+| Wörter بَاب, ثَابِت, تَاب, ثَبَات | Einheit 4, Hypothesen, Tests, Üben | **aufbewahrt**: `kurs/data/lektion1.ts` (`WORDS`, Items `word:*`), Texte zu Pausalform (`WORD_VOCALIZATION_NOTE`) |
 | Lange Vokale (بَا, تَا, ثَا), Alif als Dehnung | Einheit 4, Silbenbaukasten | **aufbewahrt**: `SYLLABLES` (Items `syl:*-long`), Konzept-Aufgaben `concept:alif-role` |
-| Verbindungsregeln, Lücken-Beispiele | Einheit 4 | **aufbewahrt**: komplettes altes Material der vier Einheiten in `content/later/units-einheit-1-bis-4.ts` (Hypothesen, Erklärtexte, Gates) |
-| Schreibübungen (Nachzeichnen, frei) | Einheit 1, 2 und Phase 5 | **aufbewahrt**: `ui/WriteTask.tsx`, `ui/WritingPad.tsx`, `domain/handwriting/*`, `features/blocks.tsx` (`WriteSeq`). Kein Eintrag im Pfad |
+| Verbindungsregeln, Lücken-Beispiele | Einheit 4 | **aufbewahrt**: komplettes altes Material der vier Einheiten in `kurs/data/later/units-einheit-1-bis-4.ts` (Hypothesen, Erklärtexte, Gates) |
+| Schreibübungen (Nachzeichnen, frei) | Einheit 1, 2 und Phase 5 | **aufbewahrt**: `lernpfad/ui/WriteTask.tsx`, `lernpfad/ui/WritingPad.tsx`, `evaluation/handwriting/*`, `lernpfad/views/blocks.tsx` (`WriteSeq`). Kein Eintrag im Pfad |
 | Reflexionsaufgaben (Texteingabe „Erkläre in eigenen Worten“) und Sicherheitsangabe | Phase 3/4 | entfernt (Anfänger sollen nicht schreiben); Texte der Elaboration stehen im alten Einheiten-Material |
-| Phasen-Oberfläche pro Einheit, Vorab-Test, Selbsteinschätzung, Zeitreise-Simulation | v2 | UI entfernt, Logik (Simulation) in `domain/lektion/state.ts` erhalten. Die alte Oberfläche liegt im Git-Verlauf (Commit `bf2ac92`) |
+| Phasen-Oberfläche pro Einheit, Vorab-Test, Selbsteinschätzung, Zeitreise-Simulation | v2 | UI entfernt, Logik (Simulation) in `evaluation/state.ts` erhalten. Die alte Oberfläche liegt im Git-Verlauf (Commit `bf2ac92`) |
 | Verständnis-Check und Einheiten-Entscheidung mit Schwellen | v2 Phase 4/6 | ersetzt durch „Wiederholung“-Lektionen und Bereich „Üben“ |
 
-Ein Test (`tests/path.test.ts`) stellt sicher, dass **kein** Pfad-Inhalt (Texte, Aufgaben, Antwortoptionen) Wörter, lange Vokale oder Verbindungsregeln enthält, und dass Strecke 1 kein Tashkeel-Zeichen, Strecke 2 keine Buchstaben und Strecke 3 zuerst nur ب verwendet.
+Ein Test (`kurs/tests/path.test.ts`) stellt sicher, dass **kein** Pfad-Inhalt (Texte, Aufgaben, Antwortoptionen) Wörter, lange Vokale oder Verbindungsregeln enthält, und dass Strecke 1 kein Tashkeel-Zeichen, Strecke 2 keine Buchstaben und Strecke 3 zuerst nur ب verwendet.
 
 ## 6. Technische Änderungen
-- `content/path.ts` (neu): Strecken, 23 Lektionen als Folgen von Bildschirmen, Hypothesen mit Vorgabe, Fehler-Lektion aus dem Lernstand.
-- `domain/lektion/tasks.ts`: `pathTask` baut Aufgaben mit kleinen Pools (nie nicht eingeführte Buchstaben oder Zeichen als Antwort, nur neutrale Ablenker), `drillSets` (Übung und Nachtest disjunkt), Silben-Aufgaben nie mit langen Silben gemischt.
-- `domain/lektion/state.ts`: Zustand v3 (`lessons`, `hyp`, `srs`, `log`, `confusions`); alte Stände (v2) werden nicht übernommen.
+- `kurs/data/path.ts` (neu): Strecken, 23 Lektionen als Folgen von Bildschirmen, Hypothesen mit Vorgabe, Fehler-Lektion aus dem Lernstand.
+- `evaluation/tasks.ts`: `pathTask` baut Aufgaben mit kleinen Pools (nie nicht eingeführte Buchstaben oder Zeichen als Antwort, nur neutrale Ablenker), `drillSets` (Übung und Nachtest disjunkt), Silben-Aufgaben nie mit langen Silben gemischt.
+- `evaluation/state.ts`: Zustand v3 (`lessons`, `hyp`, `srs`, `log`, `confusions`); alte Stände (v2) werden nicht übernommen.
 - `features/play/*` (neu): `Screen`, `TaskView`, `Slides`, `LessonPlayer`. `features/Start.tsx` ist jetzt der Lernpfad.
-- Design-System: `lektion.css`, Abschnitt „Mobile Lernoberfläche“.
+- Design-System: `templates/lektion.css`, Abschnitt „Mobile Lernoberfläche“.
 
 ## 7. Prüfstatus
 80 Unit-Tests (Inhalt, Aufgaben, Kompetenzen, Wiederholung, Verwechslungen, Pfad-Grenzen, Speicherung). Browser-Durchlauf (Playwright/Chromium, 45 Prüfungen) gegen den Server **und** die Einzeldatei: Pfad, Sperrung, alle 23 Lektionen, Fehlerfeedback mit Wiederholung, Speicherung nach Neuladen, Audioaufruf, Verwechslungs-Übung, Inhaltsgrenzen, 360×640 und 430×932 ohne horizontales Scrollen und mit sichtbarem Hauptbutton, Tastaturfokus.

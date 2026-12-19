@@ -23,7 +23,7 @@ Hinweis: Ein Konsonant allein ist nicht sprechbar. Der Buchstabenlaut wird darum
 | Zweite und dritte Stimme (empfohlen) | gleiche Namen mit Suffix `-v2`, `-v3` | wie oben | Sprechervielfalt (siehe unten) |
 | Echte Langsam-Aufnahmen (optional) | `*-slow.m4a` | wie oben, deutlich gesprochen | ersetzt technische Verlangsamung |
 
-Die Oberfläche zeigt für fehlende Assets „Audio noch nicht verfügbar“ und lässt Hörübungen dazu weg. Sobald eine Datei in `public/audio/` liegt und im `AUDIO_MANIFEST` (`src/lektion/audio/manifest.ts`) eingetragen ist, werden Player und Hörübungen automatisch aktiv. Die Tests prüfen, dass jede Manifest-Datei existiert.
+Die Oberfläche zeigt für fehlende Assets „Audio noch nicht verfügbar“ und lässt Hörübungen dazu weg. Sobald eine Datei in `public/audio/` liegt und im `AUDIO_MANIFEST` (`audio/manifest.ts`) eingetragen ist, werden Player und Hörübungen automatisch aktiv. Die Tests prüfen, dass jede Manifest-Datei existiert.
 
 ## Anforderungen an Sprecher und Aufnahme
 - Muttersprachliche arabischsprechende Person mit klarer, nicht dialektal gefärbter Standardaussprache (Hocharabisch oder deutlich neutrale Aussprache), Rückmeldung einer zweiten arabischsprachigen Person.

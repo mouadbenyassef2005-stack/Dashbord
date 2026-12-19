@@ -9,7 +9,8 @@
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "build:html": "vite build -c vite.standalone.config.ts && cp dist-html/index.html arabisch-lektion-1.html"
+    "build:html": "vite build -c utils/standalone/vite.config.ts && cp dist-html/index.html arabisch-lektion-1.html",
+    "e2e": "node utils/e2e-lektion.mjs http://localhost:3000 ./screenshots"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.0",

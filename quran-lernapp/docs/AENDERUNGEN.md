@@ -115,7 +115,7 @@ Struktur je Änderung: **1 Problem · 2 Änderung · 3 Grundlage · 4 Erwarteter
 
 ### D3. Design-System und Barrierefreiheit
 1. **Problem:** Einzelne CSS-Regeln, Kontraste unter AA.
-2. **Änderung:** Tokens (Farben, Abstände, Radien, Schrift), Komponenten (Buttons, Karten, Eingaben, Fortschritt, Feedback, Audio, arabische Zeichen, Aufgaben) in `lektion.css`. Kontrast: `muted` 3,8→5,3:1, `warn` 4,1→5,2:1, `gold` 3,8→5,5:1 (berechnet). Sichtbarer Fokus, Tastaturbedienung, Radiogruppen mit Beschriftung, `aria-live` für Audio-Zustände, reduzierte Bewegung, Rückmeldung nie nur über Farbe.
+2. **Änderung:** Tokens (Farben, Abstände, Radien, Schrift), Komponenten (Buttons, Karten, Eingaben, Fortschritt, Feedback, Audio, arabische Zeichen, Aufgaben) in `templates/lektion.css`. Kontrast: `muted` 3,8→5,3:1, `warn` 4,1→5,2:1, `gold` 3,8→5,5:1 (berechnet). Sichtbarer Fokus, Tastaturbedienung, Radiogruppen mit Beschriftung, `aria-live` für Audio-Zustände, reduzierte Bewegung, Rückmeldung nie nur über Farbe.
 3. **Grundlage:** WCAG 2.2 (W3C 2023).
 4. **Prüfung:** Screenreader-Test (NVDA/VoiceOver) und automatisierte Prüfung (z. B. axe) stehen **aus**.
 

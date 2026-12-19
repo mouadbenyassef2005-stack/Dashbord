@@ -2,7 +2,7 @@
 
 **Status: nicht durchgeführt.** Die Texte wurden nach phonetischer Fachliteratur formuliert, aber von keiner arabischsprachigen Person gegengelesen. Bitte jede Zeile mit ✓ / ✗ / Korrektur abzeichnen lassen und Datum und Name festhalten.
 
-## 1. Aussprachebeschreibungen (Quelle: `content/lektion1.ts`)
+## 1. Aussprachebeschreibungen (Quelle: `kurs/data/lektion1.ts`)
 | Gegenstand | Aktuelle Aussage | Prüffrage | ✓/✗ |
 |---|---|---|---|
 | Fatha | Kurzes a, Zunge flach, Kiefer geöffnet. Deutsches „a“ ist Annäherung, je nach Nachbarlaut heller/dunkler. | Stimmt die Beschreibung für Hocharabisch? Ist „Wasser“ ein brauchbarer Vergleich? | |

@@ -26,14 +26,14 @@ Alles unter „Umsetzung“ ist im Code umgesetzt und durch Unit-Tests und einen
 
 **Priorität 1: kritische Lernprobleme**
 - [x] Echte Aufnahmen integriert (13 Dateien), Audio-Komponenten, ehrliche Zustände (`src/lektion/audio`, `ui/AudioPlayer.tsx`)
-- [x] Phonetik überarbeitet (`content/lektion1.ts`: `VOWEL_INFO`, `ARTICULATION`), **nicht** muttersprachlich geprüft
+- [x] Phonetik überarbeitet (`kurs/data/lektion1.ts`: `VOWEL_INFO`, `ARTICULATION`), **nicht** muttersprachlich geprüft
 - [x] Stoff in vier Einheiten geteilt (`content/units.ts`)
 - [x] Hypothesenaufgaben aus Bekanntem ableitbar umgebaut, Auflösung mit Ableitung und Fehlannahme
 - [x] Schreibweisen und Wörter geprüft und Pausalform transparent gemacht (**nicht** muttersprachlich geprüft)
 
 **Priorität 2: Lernerfolg**
-- [x] Sieben Kompetenzen in vier Bereichen, getrennt gemessen (`domain/lektion/competence.ts`)
-- [x] Wiederholungsplan pro Item **und** Kompetenz (`state.ts`: `applyToPlan`)
+- [x] Sieben Kompetenzen in vier Bereichen, getrennt gemessen (`evaluation/competence.ts`)
+- [x] Wiederholungsplan pro Item **und** Kompetenz (`evaluation/state.ts`: `applyToPlan`)
 - [x] Fehlermuster erkennen, gezielte Vergleichsübung mit Nachtest (`features/Remedial.tsx`)
 - [x] Einheiten-Entscheidung statt erzwungener Linearität (`features/phases2.tsx`: `P6`)
 - [x] Fortschritt als Kompetenzstand statt Phasenzähler (`features/Board.tsx`)
@@ -43,7 +43,7 @@ Alles unter „Umsetzung“ ist im Code umgesetzt und durch Unit-Tests und einen
 - [x] Feedback mit Text und Symbol statt nur Farbe, Hinweise, Rücksprung zur Erklärung
 - [x] Merkhilfen werden abgebaut (4 Stufen)
 - [x] Kontraste korrigiert, Fokus, Touch-Ziele 48 px, reduzierte Bewegung
-- [x] Gescoptes Design-System in `src/lektion/lektion.css` (Tokens, Komponenten, Zustände)
+- [x] Gescoptes Design-System in `templates/lektion.css` (Tokens, Komponenten, Zustände)
 
 **Priorität 4: Qualitätssicherung**
 - [x] 67 Unit-Tests, Browser-Durchlauf aller vier Einheiten (Server und Einzeldatei)
@@ -54,14 +54,11 @@ Alles unter „Umsetzung“ ist im Code umgesetzt und durch Unit-Tests und einen
 ## 3. Architektur nach der Überarbeitung
 
 ```
-src/lektion/
-  audio/            Manifest, Player, URL-Auflösung (Einzeldatei ersetzt urls.ts)
-  content/          letters, vowels, lektion1 (Items, Phonetik, Wörter), units (4 Einheiten × 7 Phasen)
-  domain/           scheduler (Modell), handwriting, lektion/{tasks,competence,state}
-  features/         LektionPage, UnitFrame, phases1/2, guided, explain, blocks, Board, Remedial, Practice, Profil, Start
-  ui/               AudioPlayer, SpeakCompare, WritingPad, WriteTask, parts
-  lektion.css       Design-System (gescoped auf .qd)
-public/audio/       Aufnahmen
+qaidah/       Projekt-Paket (settings.ts, .env.example)
+app/          Routen          kurs/        Inhalte (data/, tests/)
+evaluation/   Auswertung     lernpfad/    Oberfläche (views/, ui/, store.tsx)
+audio/        Aufnahmen       templates/   Rahmen, UI, Design-System
+utils/        E2E, Einzeldatei-Build      public/audio/  Aufnahmen
 ```
 
 Die Sieben-Phasen-Architektur bleibt als Gerüst **pro Einheit** erhalten (kompakt statt einmal lang).

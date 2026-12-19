@@ -1,0 +1,110 @@
+@import "tailwindcss";
+@source "../app";
+@source "../templates";
+@source "../lernpfad";
+@source "../audio";
+
+@theme {
+  --color-bg: #f5f8f5;
+  --color-surface: #ffffff;
+  --color-ink: #18312d;
+  --color-muted: #5a6b65;
+  --color-line: #e2ebe5;
+  --color-primary: #176b58;
+  --color-primary-strong: #104c40;
+  --color-primary-soft: #e5f2ec;
+  --color-gold: #7c5a22;
+  --color-gold-soft: #f5efdf;
+  --color-ok: #2c6e49;
+  --color-ok-soft: #e4f2e9;
+  --color-warn: #a2432c;
+  --color-warn-soft: #f8e7e2;
+  --color-wrong: #d32f2f;
+  --color-wrong-soft: #fde8e8;
+  --font-ui: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-sans: var(--font-ui);
+  --shadow-card: 0 2px 6px rgb(24 49 45 / 0.035), 0 16px 38px -24px rgb(24 49 45 / 0.2);
+}
+
+html {
+  background: var(--color-bg);
+  scroll-behavior: smooth;
+}
+body {
+  background:
+    radial-gradient(ellipse at 50% -18rem, rgb(220 238 226 / 0.7), transparent 38rem),
+    var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-ui);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+a,
+input {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+a {
+  touch-action: manipulation;
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+.rise { animation: rise 0.35s ease-out both; }
+
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+::selection {
+  color: var(--color-primary-strong);
+  background: #d5ece0;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --color-bg: #101a17;
+    --color-surface: #182621;
+    --color-ink: #e7f1ec;
+    --color-muted: #9aaca4;
+    --color-line: #31443b;
+    --color-primary: #31856d;
+    --color-primary-strong: #65b99a;
+    --color-primary-soft: #203d33;
+    --color-gold: #d7b468;
+    --color-gold-soft: #392f1c;
+    --color-ok: #79c895;
+    --color-ok-soft: #20382a;
+    --color-warn: #e1967f;
+    --color-warn-soft: #392620;
+    --color-wrong: #ef6c6c;
+    --color-wrong-soft: #3c2225;
+    --shadow-card: 0 2px 6px rgb(0 0 0 / 0.12), 0 16px 38px -24px rgb(0 0 0 / 0.55);
+  }
+
+  html {
+    background: var(--color-bg);
+  }
+
+  body {
+    background:
+      radial-gradient(ellipse at 50% -18rem, rgb(38 80 61 / 0.34), transparent 38rem),
+      var(--color-bg);
+  }
+
+  ::selection {
+    color: #e7f1ec;
+    background: #315b49;
+  }
+}

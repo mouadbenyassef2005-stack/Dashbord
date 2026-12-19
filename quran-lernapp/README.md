@@ -7,19 +7,27 @@ npm install
 npm run dev                 # http://localhost:3000
 npm test                    # 80 Tests: Inhalt, Pfad-Grenzen, Aufgaben, Kompetenzen, Wiederholung, Speicherung
 npm run typecheck && npm run lint && npm run build
-node scripts/e2e-lektion.mjs http://localhost:3000 ./screenshots        # Browser-Durchlauf des gesamten Pfads (45 Prüfungen)
+npm run e2e        # Browser-Durchlauf des gesamten Pfads (45 Prüfungen)
 npm run build:html          # eine einzelne HTML-Datei (offline, Audio eingebettet): arabisch-lektion-1.html
 ```
 
 ## Seiten
 `/` Lernpfad (Lektionen öffnen als Vollbild) · `/ueben` Wiederholung nach Plan, Vergleichsübungen, freie Übung · `/profil` Kompetenzen und Zurücksetzen
 
-## Aufbau
-- `src/lektion/content`: Lernpfad (`path.ts`), Buchstaben/Items/Phonetik (`lektion1.ts`), aufbewahrtes Material für später (`later/`)
-- `src/lektion/domain`: Aufgaben (`tasks.ts`), Kompetenzen und Stufen (`competence.ts`), Zustand und Wiederholungsplan (`state.ts`), Scheduler-Modell, Handschrift
-- `src/lektion/audio` und `public/audio`: Manifest und Aufnahmen
-- `src/lektion/features` (`Start` = Lernpfad, `play/` = Lektions-Player), `ui`: Oberfläche; `lektion.css` ist das Design-System (nur unter `.qd`)
-- Zustand: localStorage `qaidah.lektion.v3`, erst nach dem Mounten geladen
+## Aufbau (Ordnerstruktur nach dem Vorbild von tarteel-api)
+```
+qaidah/        Projekt-Paket: settings.ts, .env.example          (tarteel/)
+app/           Seiten und Routen (Next.js)                       (tarteel/urls.py)
+kurs/          Inhalte: data/ (Buchstaben, Vokale, Pfad), tests/ (quran/)
+evaluation/    Aufgaben, Kompetenzen, Wiederholungsplan, Handschrift, tests/   (evaluation/)
+lernpfad/      Oberfläche: views/, ui/, store.tsx                (restapi/)
+audio/         Aufnahmen-Manifest, Player, Selbstaufnahme        (iqra/)
+templates/     App-Rahmen, UI-Bausteine, Design-System (lektion.css)   (templates/)
+utils/         E2E-Skript, Einzeldatei-Build                     (utils/)
+public/audio/  Aufnahmen
+docs/          Dokumentation und Begründungen
+```
+Jede Fach-App hat eigene Tests in `tests/`. Zustand: localStorage (Schlüssel in `qaidah/settings.ts`), erst nach dem Mounten geladen. Mitarbeit: `CONTRIBUTING.md`. CI: `.github/workflows/ci.yml` (entspricht `.travis.yml`).
 
 ## Dokumentation (`docs/`)
 `LERNPFAD-V3.md` (aktuell: Struktur, Entferntes/Aufbewahrtes, offene Probleme) · `ANALYSE-UND-PLAN.md` · `AENDERUNGEN.md` (Begründungen mit Quellen) · `AUDIO-ASSETS.md` · `PHONETIK-PRUEFLISTE.md` · `USABILITY-TESTPLAN.md` · `OFFENE-PUNKTE.md`
